@@ -154,7 +154,7 @@ require (
 	github.com/datarhei/gosrt v0.7.0
 	github.com/gorilla/websocket v1.5.1
 	github.com/ianlancetaylor/demangle v0.0.0-20240912202439-0a2b6291aafd
-	github.com/langhuihui/gomem v0.0.0-20251001011839-023923cf7683
+	github.com/langhuihui/gomem v0.0.0-20260706124745-a4f78d9d2437
 	github.com/phsym/console-slog v0.3.1
 	github.com/prometheus/client_golang v1.20.4
 	github.com/quangngotan95/go-m3u8 v0.1.0
